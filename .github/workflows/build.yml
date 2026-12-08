@@ -16,6 +16,8 @@ jobs:
           distribution: 'temurin'
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
       - name: Build Debug APK
         run: chmod +x gradlew && ./gradlew assembleDebug
       - name: Upload APK
